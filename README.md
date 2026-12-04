@@ -12,4 +12,4 @@ Electrical Engineering at Drexel University (BSEE, June 2027). I write RTL for R
 
 **Tools:** SystemVerilog · C++17 · Python · Verilator · Spike · CMake · Vivado
 
-[LinkedIn](https://www.linkedin.com/in/yesmurat/) · <your email>
+[LinkedIn](https://www.linkedin.com/in/yesmurat/) · <ys695@drexel.edu>
