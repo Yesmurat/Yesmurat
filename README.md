@@ -7,7 +7,7 @@ Electrical Engineering at Drexel University (BSEE, June 2027). I write RTL for R
 - [Daedalus](https://github.com/Yesmurat/Daedalus): 5-stage RV32I core in SystemVerilog, verified with riscv-tests, riscv-arch-test, and instruction-by-instruction Spike trace comparison under Verilator.
 
 **Experience**
-- **RTL Design Engineer Intern, Texer.AI**: contributed to [MAVERIC Core 2.0](https://github.com/texerai/maveric2), a 64-bit RISC-V core: RV64M implementation, Dromajo co-simulation integration, and performance counters for I$/D$ hit rate and CPI ([my commits](https://github.com/texerai/maveric2/commits?author=Yesmurat)).
+- **RTL Design Engineer Intern, Texer.AI**: contributed to [MAVERIC Core 2.0](https://github.com/texerai/maveric2), a 64-bit RISC-V core. Added RV64M, Dromajo co-simulation, and performance counters for I$/D$ hit rate and CPI ([my commits](https://github.com/texerai/maveric2/commits?author=Yesmurat)).
 - **FPGA work at Ghalam** (Kazakhstan): Vivado / Vitis.
 
 **Tools:** SystemVerilog · C++17 · Python · Verilator · Spike · CMake · Vivado
